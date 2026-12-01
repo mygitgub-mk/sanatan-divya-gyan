@@ -1,0 +1,1 @@
+Android Studio में इस फ़ोल्डर को खोलें। Gradle project और AndroidManifest/Gradle build files जोड़कर ऐप build करें। यह पैकेज WebView Activity और bundled वेबसाइट assets देता है; इसे सीधे APK न समझें।
